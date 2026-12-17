@@ -1392,11 +1392,11 @@
   {
    "id": 51,
    "symbol": "expedition_shuttle",
-   "status": "waiting",
+   "status": "failed",
    "done": 0,
    "count": 2,
    "made": [],
-   "error": "",
+   "error": "The image model failed (most likely out of GPU memory; see the Odysseus diffusion log)",
    "how": "redraw",
    "src": "links/delta_flyer_2.png",
    "text": "",
